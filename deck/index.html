@@ -283,6 +283,7 @@
   .nav button{ background:#2a2a2a; color:#fff; border:none; border-radius:8px; padding:7px 12px; font:inherit; cursor:pointer; }
   .notes{ position:fixed; left:16px; right:260px; bottom:12px; background:rgba(0,0,0,.88); color:#eee; font-size:15px; line-height:1.45; padding:12px 16px; border-radius:10px; display:none; z-index:50; }
   body.shownotes .notes{ display:block; }
+  body.clean .nav, body.clean .conductor{ display:none !important; }
   @media (prefers-reduced-motion: reduce){ .badge .pulse{ animation:none; } .flow .fill{ transition:none; } }
   @media print{
     @page{ size:1280px 720px; margin:0; }
@@ -960,6 +961,7 @@
 
   var start = 0;
   try { start = Math.min(slides.length - 1, Math.max(0, parseInt(location.hash.slice(1), 10) - 1 || 0)); } catch (e) {}
+  if (params.has('clean')) document.body.classList.add('clean');
   jump(start, params.has('all'));
   if (start === 0 && !params.has('all') && !params.has('nointro')) showIntro();
   window.__deck = { go:go, next:next, prev:prev, jump:jump, showIntro:showIntro, playIntro:playIntro, state:function(){ return { cur:cur, step:step, busy:busy, max:slides[cur].max }; } };
