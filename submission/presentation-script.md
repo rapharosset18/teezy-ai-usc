@@ -10,7 +10,7 @@ Deck: https://teezy-ai-usc-production.up.railway.app/deck/ (press **N** for spea
 |---|---|---|---|
 | Raphael Rosset | 1–3 | Opening, the problem, customer research | 2:00 |
 | JT Lu-Morris | 4–6 | Vision & strategy, who buys, solution | 2:00 |
-| Sid Chowdhury | 7–10 | Strategy canvas and how it works | 2:45 |
+| Sid Chowdhury | 7–10 | Strategy canvas, safety check, negotiation, payment | 2:45 |
 | Mathew Turner | 11–13 | Competition, SWOT, market size | 2:00 |
 | Bowden Eley | 14–17 | Unit economics, pro forma, funding, summary | 2:30 |
 
@@ -23,7 +23,7 @@ Slides 18 (Sources) and 19 (Appendix: try it live) are for questions.
 ### Opening — 3D badge → Slide 1 (0:00–0:20)
 **[click the badge]** It dips, springs up and dives into the red title slide.
 
-"Hi, we're Teezy: Raphael, JT, Sid, Mathew and Bowden. Trojans trade tickets every week, for football, basketball, concerts and student events. Right now, every one of those trades is a gamble. We're building the safe way to do it."
+"Hi, we're Teezy: Raphael, JT, Sid, Mathew and Bowden. Trojans trade tickets every week, for football, basketball, concerts and student events. Right now, every one of those trades is a gamble. We're building a place where students can negotiate a fair price, safely."
 
 ### Slide 2 · The problem (0:20–1:15)
 **[click]** to the slide. It tears open.
@@ -60,43 +60,43 @@ Slides 18 (Sources) and 19 (Appendix: try it live) are for questions.
 ### Slide 6 · Solution & value proposition (3:20–4:00)
 **[click]** to the slide.
 
-"Teezy is built on one rule: AI proposes, code decides. Listing is free; buyers pay a ten percent fee. There's no chat with strangers, so payment, transfer and every check happen inside Teezy. AI writes and checks every listing. A private broker finds a fair price. And Stripe holds the money until the ticket arrives."
+"Teezy is built on two things: negotiation and safety. Listing is free; buyers pay a ten percent fee. Students make offers and counter-offers inside the app, so both sides land on a price that feels fair. Every listing gets an AI safety check before it goes live. And Stripe holds the money until the ticket arrives. There's no chat with strangers, so offers, payment and transfer all happen inside Teezy."
 
 **[click]** The value proposition appears.
 
-"For USC students who buy and sell tickets with each other, Teezy is a verified student ticket exchange that holds the money until the ticket arrives and uses AI to check every listing and transfer. Unlike group chats and resale sites, nobody can talk you into paying outside it, and you can negotiate a fair price. Sid will show you how that's different."
+"For USC students who buy and sell tickets with each other, Teezy is a verified student ticket exchange where you can negotiate a fair price and the money is held until the ticket arrives. Unlike group chats and resale sites, every listing passes an AI safety check, and nobody can talk you into paying outside the app. Sid will show you how that's different."
 
 ---
 
-## Sid Chowdhury · Strategy canvas and how it works (4:00–6:45)
+## Sid Chowdhury · Strategy canvas, safety and negotiation (4:00–6:45)
 
 ### Slide 7 · Strategy canvas (4:00–4:45)
 **[click]** to the slide. The other lines fade in, then Teezy's line draws across.
 
 "This is our strategy canvas. We eliminate unprotected peer-to-peer payments and take-it-or-leave-it pricing. We reduce total fees and the hunting across group chats. We raise escrow protection and student verification above everyone else. And we create three things nobody offers students: in-app offers and counter-offers, reputation scores, and payouts that are only released once the transfer is verified."
 
-### Slide 8 · Listing (4:45–5:30)
+### Slide 8 · AI safety check (4:45–5:25)
 **[click]** to the slide. A gold line scans it in.
 
-"Posting a ticket takes one sentence."
-**[click]** "Say a seller types: 'Selling 2 OSU student tix, sixty each, Venmo me first, text me.'"
-**[click]** "Our AI fills in the game, the price and their private lowest price, and flags the outside payment and the contact details, quoting the exact words. Fixed rules check every listing too, so it works even if the AI is offline."
+"Safety starts before a ticket is even listed."
+**[click]** "Say a seller writes: 'Selling 2 OSU student tix, sixty each, Venmo me first, or text me.'"
+**[click]** "Our AI safety check flags the outside payment and the contact details, quoting the exact words and explaining why. Fixed rules check every listing too, so it works even if the AI is offline."
 **[click]** "That listing can't go live. And because there's no chat with strangers, there's nowhere else to say 'Zelle me first'."
 
-### Slide 9 · Fair price (5:30–6:10)
+### Slide 9 · Negotiation (5:25–6:10)
 **[click]** to the slide. The phone flies across.
 
-"This is what wasn't possible before."
-**[click]** "A seller would take forty dollars, but posts seventy."
-**[click]** "A buyer can pay forty-five, but won't say it. In a group chat nobody says their real number."
-**[click]** "Teezy keeps both private, finds the overlap and sets a fair forty-three dollars, capped at face value. It holds that ticket for that buyer for thirty minutes."
+"And here's negotiation. In a group chat, haggling happens with strangers and no protection. On Teezy it happens inside the app."
+**[click]** "You offer sixty-two dollars; the seller counters at eighty."
+**[click]** "You come up to seventy-two; she meets you at seventy-four."
+**[click]** "You accept, and that's your price: capped at face value, with every offer recorded. Both sides know they got a fair deal."
 
 ### Slide 10 · Payment (6:10–6:45)
-**[click]** to the slide. The $43 flies into the flow.
+**[click]** to the slide. The $74 flies into the flow.
 
 "Then the money. The buyer pays once, through Stripe, and the money is held."
 **[click]** "The seller transfers the ticket in the official USC app."
-**[click]** "AI checks the screenshot: right game, right buyer, right number of tickets."
+**[click]** "It shows up in the buyer's own ticket account."
 **[click]** "Only the buyer can confirm."
 **[click]** "Then Stripe pays the seller."
 **[click]** "So: no ID photos, one payment, and a face-value cap. Mathew will show you how we compare."
@@ -110,14 +110,14 @@ Slides 18 (Sources) and 19 (Appendix: try it live) are for questions.
 
 "Here's how we compare with Student Seats, SeatGeek, which is USC's official resale partner, StubHub, Ticketmaster, Gametime, and group chats. The big marketplaces protect buyers with a guarantee: a refund *after* something goes wrong. But anyone can sell, and prices aren't capped. Student Seats is closest: verified students and escrow."
 
-**[click]** The AI rows light up.
+**[click]** The negotiation and safety-check rows light up.
 
-"But only Teezy lets students negotiate inside a protected app, and only Teezy checks every listing, brokers the price and checks the transfer with AI."
+"But only Teezy combines negotiation with protection: students make offers and counter-offers inside the app, and every listing passes an AI safety check before it goes live."
 
 ### Slide 12 · SWOT (7:25–8:05)
 **[click]** to the slide.
 
-"Our strengths: verified students, Stripe escrow and AI checks in one product that already works. Our weaknesses: a thin margin per ticket at a ten percent fee, we depend on USC's transfer rules, and every campus needs buyers and sellers to start. The opportunity: DPS is already warning students, and nobody we asked knew a safe option. The threats: SeatGeek is USC's official partner, Student Seats is expanding, and USC could restrict student resale."
+"Our strengths: verified students, Stripe escrow and an AI safety check in one product that already works, and the only protected place to negotiate. Our weaknesses: a thin margin per ticket at a ten percent fee, we depend on USC's transfer rules, and every campus needs buyers and sellers to start. The opportunity: DPS is already warning students, and nobody we asked knew a safe option. The threats: SeatGeek is USC's official partner, Student Seats is expanding, and USC could restrict student resale."
 
 ### Slide 13 · Market size (8:05–8:45)
 **[click]** to the slide.
@@ -131,7 +131,7 @@ Slides 18 (Sources) and 19 (Appendix: try it live) are for questions.
 ### Slide 14 · Unit economics (8:45–9:35)
 **[click]** to the slide. It lands like a stamp.
 
-"Here's one fifty-dollar ticket. The buyer pays fifty-five. After Stripe's card fee, the payout to the seller, Stripe's monthly fee for the seller's account, the AI checks and a dispute reserve, Teezy keeps about a dollar forty-three. That's twenty-nine percent of the fee."
+"Here's one fifty-dollar ticket. The buyer pays fifty-five. After Stripe's card fee, the payout to the seller, Stripe's monthly fee for the seller's account, the AI safety check and a dispute reserve, Teezy keeps about a dollar forty-three. That's twenty-nine percent of the fee."
 
 **[click]** "Three things must be true. Price: at a twelve percent fee we keep two dollars forty, and breakeven drops from about 29 campuses to 17. Seller activity: Stripe's two dollars a month per active seller is our biggest cost, so more sales per seller shrink it. And adoption: we assume Teezy carries about thirty percent of a campus's student trades by year three. USC alone sold over ten thousand student season tickets in 2021."
 
@@ -155,12 +155,12 @@ Slides 18 (Sources) and 19 (Appendix: try it live) are for questions.
 ## For questions
 
 - **Slide 18 · Sources:** where each number comes from. Our own estimates are labelled on each slide.
-- **Slide 19 · Appendix: try it live:** both builds running in real phones. Tap inside a phone to use it, and click outside it to get the arrow keys back. Sign in with any USC email; the code shows on screen.
+- **Slide 19 · Appendix: try it live:** both builds running in real phones (the vision build shows the full offers and counter-offers screens). Tap inside a phone to use it, and click outside it to get the arrow keys back. Sign in with any USC email; the code shows on screen.
 
 **Likely questions, short answers:**
 - *Is USC on board?* "Not yet. A USC partnership is what we'd ask for. USC's transfer rules allow student-to-student transfers to current students."
 - *Why not just use SeatGeek?* "SeatGeek is open to anyone, doesn't cap prices, and protects you with a refund after the fact. Teezy is students only, capped at face value, and holds the money until the ticket arrives."
 - *Isn't the margin too thin?* "At a ten percent fee, yes, it's thin. That's why price is the first thing that must be true: at twelve percent, breakeven drops from about 29 campuses to 17."
-- *What does the AI actually do?* "It reads what students type, flags outside payment and contact details, finds the fair price between two private limits, and checks the transfer screenshot. Code makes every decision about money."
+- *What does the AI actually do?* "One job: the safety check. It reads every listing before it goes live and flags outside payment, contact details and requests for your ID, quoting the exact words. Fixed rules check too. Negotiation and payments are plain app features."
 - *Are the numbers real?* "Enrollment, Stripe fees, the DPS email and our survey are real. Ticket price, trading share, adoption and costs are our estimates, and each slide says so."
 - *Can you really launch on $15K?* "For one campus, yes, because the team works unpaid in year one and the product is already built. The money covers launch marketing, legal and insurance, and hosting. Scaling to more campuses needs the seed round."

@@ -193,8 +193,8 @@
 
   /* 11 comparison */
   .cmphead{ display:flex; justify-content:space-between; align-items:flex-end; gap:30px; }
-  .cmphead h2{ font-size:40px; white-space:nowrap; }
-  .cmplede{ width:330px; flex:none; font-size:15.5px; line-height:1.4; color:var(--soft); font-weight:600; padding-bottom:4px; }
+  .cmphead h2{ font-size:36px; white-space:nowrap; }
+  .cmplede{ width:300px; flex:none; font-size:14.5px; line-height:1.4; color:var(--soft); font-weight:600; padding-bottom:4px; }
   .cmplede b{ color:var(--cardinal); }
   .cmx{ position:relative; margin-top:22px; display:grid; gap:0; }
   .cr{ display:grid; grid-template-columns:236px 128px repeat(6, 1fr); align-items:center; border-bottom:1.5px solid var(--line); min-height:47px; position:relative; z-index:1; }
@@ -217,8 +217,8 @@
   .tzname i{ display:inline-block; width:.3em; height:.3em; border-radius:2px; background:var(--gold); margin-left:2px; }
   /* the highlighted Teezy column sits behind its cells */
   .tzglow{ position:absolute; top:-10px; bottom:-10px; left:236px; width:128px; border-radius:18px; background:var(--cardinal); box-shadow:0 22px 40px -18px rgba(153,0,0,.7); z-index:0; }
-  .s-cmp.lit .cr:nth-child(n+6):nth-child(-n+9) .c.tz .y{ box-shadow:0 0 0 4px rgba(255,204,0,.6); }
-  .s-cmp.lit .cr:nth-child(n+6):nth-child(-n+9){ background:linear-gradient(90deg, rgba(255,204,0,.16), rgba(255,204,0,0) 80%); }
+  .s-cmp.lit .cr:nth-child(n+6):nth-child(-n+7) .c.tz .y{ box-shadow:0 0 0 4px rgba(255,204,0,.6); }
+  .s-cmp.lit .cr:nth-child(n+6):nth-child(-n+7){ background:linear-gradient(90deg, rgba(255,204,0,.16), rgba(255,204,0,0) 80%); }
   .cmpnote{ font-size:12.5px; color:var(--faint); margin-top:20px; }
 
   /* 12 rollout */
@@ -301,6 +301,15 @@
   .src{ font-size:15px; line-height:1.55; color:var(--soft); columns:2; column-gap:40px; margin-top:24px; }
   .src p{ margin:0 0 8px; break-inside:avoid; }
 
+  /* negotiation ladder */
+  .nego{ display:grid; gap:14px; margin-top:26px; }
+  .nrow2{ display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+  .bid{ font-size:22px; font-weight:900; padding:12px 18px; border-radius:14px; white-space:nowrap; }
+  .bid.you{ background:var(--paper); color:var(--ink); }
+  .bid.them{ background:var(--cardinal-wash); color:var(--cardinal); }
+  .bid.agreed{ background:var(--green); color:#fff; box-shadow:0 12px 26px -12px rgba(19,128,79,.8); }
+  .nrow2 .arr{ font-size:24px; color:var(--faint); font-weight:900; }
+  .pill.safe{ background:var(--green-wash); color:var(--green-text); }
   /* strategy canvas (ERRC) */
   .cv-wrap{ margin-top:14px; }
   .canvas{ width:100%; height:auto; display:block; overflow:visible; }
@@ -379,7 +388,7 @@
         <div class="wm">teezy<i></i></div>
         <p class="kicker" style="margin-top:46px">Business case · Student ticket resale</p>
         <h1>Trojans trade tickets every week. It shouldn't be a gamble.</h1>
-        <p class="lede">Teezy is a USC-only ticket exchange where AI spots scams, finds fair deals, and checks every transfer, and nobody gets paid until the ticket arrives.</p>
+        <p class="lede">Teezy is a USC-only ticket exchange where students negotiate a fair price, an AI safety check screens every listing, and nobody gets paid until the ticket arrives.</p>
       </div>
       <div class="phone"><img src="shots/home.jpg" alt="Teezy home screen"></div>
     </div>
@@ -441,23 +450,23 @@
     <h2>Three people decide whether Teezy works on a campus.</h2>
     <div class="people">
       <div class="person" data-auto><span class="role">Buyer</span><h4>Student looking for a ticket</h4><p>Wants the right ticket at a fair price, without sending money to a stranger.</p><p class="ev">8 of 16 are very worried about scams. 12 of 16 would pay about $5 for a safe trade.</p></div>
-      <div class="person" data-auto><span class="role">Seller</span><h4>Student with a spare ticket</h4><p>Wants it sold fast, at a price they choose, and to get paid without chasing anyone.</p><p class="ev">Free to list. Lowest price stays private. Paid by Stripe once the buyer confirms.</p></div>
+      <div class="person" data-auto><span class="role">Seller</span><h4>Student with a spare ticket</h4><p>Wants it sold fast, at a price they choose, and to get paid without chasing anyone.</p><p class="ev">Free to list. Make or answer offers in the app. Paid by Stripe once the buyer confirms.</p></div>
       <div class="person" data-auto><span class="role">Gatekeeper</span><h4>USC Ticket Office and DPS</h4><p>Control student-to-student transfers and are already warning students about scams.</p><p class="ev">USC allows transfers to current students. DPS tells students to use buyer-protected platforms.</p></div>
     </div>
     <p class="assume">Evidence is from our survey of 16 USC students (Sept 2026) and USC's published policies. We have not run customer interviews yet.</p>
   </section>
 
   <!-- 4 -->
-  <section class="slide" data-in="diamond" data-notes="Teezy does four things with AI. You post a ticket the way you would text a friend, and the AI writes the listing. It checks every listing before it goes live. It brokers deals privately, so nobody reveals their limit. And it checks the transfer before Stripe pays the seller. There is no chat with strangers, so there is nowhere for a scammer to say Zelle me first. [click] The rule throughout: AI proposes, code decides.">
+  <section class="slide" data-in="diamond" data-notes="Teezy is built on two things: negotiation and safety. Listing is free; buyers pay a 10% fee. Students make offers and counter-offers inside the app, so both sides land on a price that feels fair. Every listing gets an AI safety check before it goes live. And Stripe holds the money until the ticket arrives. There is no chat with strangers, so there is nowhere for a scammer to say Zelle me first. [click] Here is our value proposition.">
     <p class="kicker">Solution &amp; value proposition</p>
-    <h2>Teezy: <span class="red">AI proposes,</span> code decides.</h2>
-    <p class="lede">Listing is free; buyers pay a 10% fee on top of the ticket. There's no chat with strangers: payment, transfer and every check happen inside Teezy.</p>
+    <h2>Teezy: <span class="red">negotiate,</span> safely.</h2>
+    <p class="lede">Listing is free; buyers pay a 10% fee on top of the ticket. There's no chat with strangers: offers, payment and transfer all happen inside Teezy.</p>
     <div class="pillars">
-      <div class="pillar" data-auto><div class="ic" style="background:var(--warn-wash);color:var(--warn-text)">!</div><h3>AI listing check</h3><p>Writes your listing from one sentence, then blocks outside payment, contact details and above-face-value prices before it goes live.</p></div>
-      <div class="pillar" data-auto><div class="ic" style="background:var(--cardinal);color:#fff">AI</div><h3>Private broker</h3><p>Buyers and sellers tell Teezy their real limit. It finds the fair price without showing either side.</p></div>
-      <div class="pillar" data-auto><div class="ic" style="background:var(--green-wash);color:var(--green-text)">✓</div><h3>Escrow on Stripe</h3><p>Your money is held until the ticket is in your account. AI checks the transfer screenshot first.</p></div>
+      <div class="pillar" data-auto><div class="ic" style="background:var(--cardinal);color:#fff">⇄</div><h3>Negotiate a fair price</h3><p>Make an offer, counter, accept. Every offer stays in the app, and prices are capped at face value.</p></div>
+      <div class="pillar" data-auto><div class="ic" style="background:var(--warn-wash);color:var(--warn-text)">!</div><h3>AI safety check</h3><p>Every listing is checked before it goes live. Outside payment and contact details are blocked.</p></div>
+      <div class="pillar" data-auto><div class="ic" style="background:var(--green-wash);color:var(--green-text)">✓</div><h3>Escrow on Stripe</h3><p>Your money is held until the ticket is in your account. The seller is paid after you confirm.</p></div>
     </div>
-    <div class="uvp" data-build="1"><b>For USC students who buy and sell tickets with each other,</b> Teezy is a verified student ticket exchange that holds the money until the ticket arrives and uses AI to check every listing and transfer. <b>Unlike group chats and resale sites,</b> nobody can talk you into paying outside it, and you can negotiate a fair price.</div>
+    <div class="uvp" data-build="1"><b>For USC students who buy and sell tickets with each other,</b> Teezy is a verified student ticket exchange where you can negotiate a fair price and the money is held until the ticket arrives. <b>Unlike group chats and resale sites,</b> every listing passes an AI safety check, and nobody can talk you into paying outside the app.</div>
   </section>
 
   <!-- 4b strategy canvas -->
@@ -469,15 +478,15 @@
   </section>
 
   <!-- 5 -->
-  <section class="slide" data-in="scan" data-notes="Posting is one sentence. [click] A seller types it the way they would text a friend. [click] The AI fills in the game, the price and their private lowest price, and checks it. [click] If someone tries to sneak in a Venmo handle or a phone number, the listing cannot go live. There is no chat with strangers, so a scammer has no way to pull you off Teezy.">
+  <section class="slide" data-in="scan" data-notes="Safety starts before a ticket is even listed. [click] Say a seller writes: Venmo me first, or text me. [click] Our AI safety check flags the outside payment and the contact details, quoting the exact words, and fixed rules check too. [click] That listing cannot go live. There is no chat with strangers, so a scammer has no way to pull you off Teezy.">
     <div class="demo">
       <div class="phone listing" data-morph="phone"><img src="shots/scam.jpg" alt="Teezy blocks a listing with a Venmo handle and a phone number"></div>
       <div class="copy">
-        <p class="kicker">Solution · Listing</p>
-        <h2>Post in one sentence. AI checks it before it goes live.</h2>
+        <p class="kicker">Solution · AI safety check</p>
+        <h2>Every listing gets an AI safety check before it goes live.</h2>
         <ul class="steps">
-          <li data-build="1"><span class="k"><span class="pill warn">Type</span></span><span>“Selling 2 OSU student tix $60 each, venmo me first @tickets_usc or text 213-555-0199”</span></li>
-          <li data-build="2"><span class="k"><span class="pill ai">AI</span></span><span>Fills in the game, the price and the private lowest price, and flags the outside payment and contact details, quoting the exact words.</span></li>
+          <li data-build="1"><span class="k"><span class="pill warn">Listing</span></span><span>“Selling 2 OSU student tix $60 each, venmo me first @tickets_usc or text 213-555-0199”</span></li>
+          <li data-build="2"><span class="k"><span class="pill ai">AI</span></span><span>Flags the outside payment and the contact details, quoting the exact words and explaining why.</span></li>
           <li data-build="2"><span class="k"><span class="pill code">Rules</span></span><span>A listing with a payment handle, phone number or link can't go live. Fixed rules check too, even if the AI is offline.</span></li>
         </ul>
         <div class="callout gold" data-build="3">There's no chat with strangers on Teezy, so there's nowhere to say “Zelle me first.” The only way to pay is inside Teezy, with the money held.</div>
@@ -486,42 +495,35 @@
   </section>
 
   <!-- 6 -->
-  <section class="slide" data-in="iris" data-from="phone" data-hook="broker" data-notes="This is what wasn't possible before. [click] A seller would take 40, but posts 70. [click] A buyer can pay 45, but won't say it. In a group chat, nobody says their real number. [click] Teezy keeps both private, finds the overlap, and sets a fair 43 dollars, capped at face value, held for that buyer for 30 minutes.">
-    <div class="demo" style="gap:44px">
-      <div class="row" style="flex:none;gap:16px">
-        <div class="phone sm" data-morph="phone"><img src="shots/seller.jpg" alt="Seller post read into a listing with a private floor"></div>
-        <div class="phone sm bottom"><img src="shots/match.jpg" alt="Broker found a deal at $43, held for the buyer"></div>
-      </div>
+  <section class="slide" data-in="iris" data-from="phone" data-notes="And here is negotiation. In a group chat, haggling happens with strangers and no protection. On Teezy it happens inside the app. [click] You offer 62 dollars; the seller counters at 80. [click] You come up to 72; she meets you at 74. [click] You accept, and that price is yours: capped at face value, with every step recorded. Both sides feel they got a fair price.">
+    <div class="demo" style="gap:56px">
+      <div class="phone" data-morph="phone"><img src="shots/offers.jpg" alt="Offers and counter-offers in Teezy: You $62, Maya $80, You $72, Maya $74"></div>
       <div class="copy">
-        <p class="kicker">Solution · Fair price</p>
-        <h2>Both sides keep their limit secret. AI still finds the deal.</h2>
-        <div class="track">
-          <div class="rail"></div>
-          <div class="cap" style="left:85.7%"><span>$80 face value cap</span></div>
-          <div class="zone" data-zone style="left:28.6%;width:7.1%"></div>
-          <span class="tick" style="left:0%">$20</span><span class="tick" style="left:28.6%">$40</span><span class="tick" style="left:57.1%">$60</span><span class="tick" style="left:100%">$90</span>
-          <div class="pin seller" data-pin="s" data-build="1" style="left:28.6%"><span class="tag">Seller would take $40 <span class="lock">PRIVATE</span></span><span class="stem"></span><span class="knob"></span></div>
-          <div class="pin buyer" data-pin="b" data-build="2" style="left:35.7%"><span class="tag">Buyer can pay $45 <span class="lock">PRIVATE</span></span><span class="stem"></span><span class="knob"></span></div>
-          <div class="deal" data-deal data-build="3" data-morph="money" style="left:32.9%"><div class="coin">$43 <small data-clock>held 30:00</small></div></div>
+        <p class="kicker">Solution · Negotiation</p>
+        <h2>Make an offer. Counter. Meet at a fair price.</h2>
+        <div class="nego">
+          <div class="nrow2" data-build="1"><span class="bid you">You offer $62</span><span class="arr">→</span><span class="bid them">Maya counters $80</span></div>
+          <div class="nrow2" data-build="2"><span class="bid you">You $72</span><span class="arr">→</span><span class="bid them">Maya $74</span></div>
+          <div class="nrow2" data-build="3"><span class="bid agreed" data-morph="money">Deal at $74 · 2 tickets, $148</span></div>
         </div>
-        <ul class="steps" style="margin-top:30px">
-          <li data-build="3"><span class="k"><span class="pill ai">AI</span></span><span>Reads “would take 40” and “45 max” from how students actually talk.</span></li>
-          <li data-build="3"><span class="k"><span class="pill code">Code</span></span><span>Splits the difference, caps at face value, and holds the ticket for that buyer only.</span></li>
+        <ul class="steps" style="margin-top:22px">
+          <li data-build="3"><span class="k"><span class="pill safe">Fair</span></span><span>Both sides see every offer. The price can't go above face value.</span></li>
+          <li data-build="3"><span class="k"><span class="pill code">Safe</span></span><span>The whole negotiation stays inside Teezy, with verified students only.</span></li>
         </ul>
       </div>
     </div>
   </section>
 
   <!-- 7 -->
-  <section class="slide" data-in="diamond" data-from="money" data-hook="escrow" data-notes="Then the money. The buyer pays through Stripe, and the money is held. [click] The seller transfers in the official USC ticket app. [click] AI checks the screenshot: right game, right buyer. [click] Only the buyer can confirm. [click] Then Stripe pays the seller. [click] So: no ID photos, one payment, and a face-value cap.">
+  <section class="slide" data-in="diamond" data-from="money" data-hook="escrow" data-notes="Then the money. The buyer pays once, through Stripe, and the money is held. [click] The seller transfers the ticket in the official USC ticket app. [click] The ticket shows up in the buyer's account. [click] Only the buyer can confirm. [click] Then Stripe pays the seller. [click] So: no ID photos, one payment, and a face-value cap.">
     <p class="kicker">Solution · Payment</p>
     <h2>Nobody gets paid until the ticket arrives.</h2>
     <div class="flow">
       <div class="line"></div><div class="fill" data-fill></div>
-      <div class="token" data-token data-morph="money"><div class="coin">$43 <span class="lk" data-lk>HELD</span></div></div>
+      <div class="token" data-token data-morph="money"><div class="coin">$74 <span class="lk" data-lk>HELD</span></div></div>
       <div class="fstep"><div class="dot">$</div><h4>Buyer pays</h4><p>Through Stripe Checkout. One payment, held, not sent to the seller.</p></div>
       <div class="fstep"><div class="dot">→</div><h4>Seller transfers</h4><p>In the official USC ticket app, like DPS recommends.</p></div>
-      <div class="fstep ai"><div class="dot">AI</div><h4>AI checks it</h4><p>Reads the screenshot: right game, right buyer, right number of tickets.</p></div>
+      <div class="fstep"><div class="dot">🎟</div><h4>Ticket arrives</h4><p>It shows up in the buyer's own USC ticket account.</p></div>
       <div class="fstep"><div class="dot">✓</div><h4>Buyer confirms</h4><p>Only the buyer can confirm. The seller can't confirm for them.</p></div>
       <div class="fstep"><div class="dot">$</div><h4>Seller is paid</h4><p>Stripe Connect transfer. Problems pause the payout.</p></div>
     </div>
@@ -535,9 +537,9 @@
   </section>
 
   <!-- 11 -->
-  <section class="slide s-cmp" data-in="flip" data-hook="cmp" data-notes="Here's how we compare. Teezy is the only protected app where you can negotiate, because we wanted every student to feel they got a fair price. Big marketplaces like StubHub, Ticketmaster, Gametime and USC's own partner SeatGeek protect buyers with a guarantee, but anyone can sell, and prices aren't capped. Student Seats is closest: verified students and escrow. [click] And only Teezy uses AI: it checks every listing before it goes live, brokers a fair price without anyone revealing their limit, and checks the transfer before the seller is paid.">
+  <section class="slide s-cmp" data-in="flip" data-hook="cmp" data-notes="Here's how we compare. Teezy is the only protected app where you can negotiate, because we wanted every student to feel they got a fair price. Big marketplaces like StubHub, Ticketmaster, Gametime and USC's own partner SeatGeek protect buyers with a guarantee, but anyone can sell, and prices aren't capped. Student Seats is closest: verified students and escrow. [click] And only Teezy combines negotiation with protection: students make offers and counter-offers inside the app, and every listing passes an AI safety check before it goes live.">
     <div class="cmphead">
-      <div><p class="kicker">Competition</p><h2>Only Teezy checks every trade with AI.</h2></div>
+      <div><p class="kicker">Competition</p><h2>Only Teezy lets students negotiate, safely.</h2></div>
       <p class="cmplede"><b>The only protected app where you can negotiate</b>, so buyers and sellers both know the price is fair. And guarantees refund you <i>after</i> a scam; Teezy stops it before you pay.</p>
     </div>
     <div class="cmx" data-cmx>
@@ -546,10 +548,8 @@
       <div class="cr" data-auto><div class="lab">Verified students only<small>no strangers or fake profiles</small></div><div class="c tz"><span class="y">✓</span><em>USC email</em></div><div class="c"><span class="y">✓</span><em>school email</em></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div></div>
       <div class="cr" data-auto><div class="lab">Money held until the ticket arrives<small>seller isn't paid first</small></div><div class="c tz"><span class="y">✓</span><em>Stripe escrow</em></div><div class="c"><span class="y">✓</span><em>Trustap escrow</em></div><div class="c"><span class="m">Guarantee</span></div><div class="c"><span class="m">Guarantee</span></div><div class="c"><span class="m">Guarantee</span></div><div class="c"><span class="m">Guarantee</span></div><div class="c"><span class="x">—</span></div></div>
       <div class="cr" data-auto><div class="lab">Price capped at face value<small>no price-gouging</small></div><div class="c tz"><span class="y">✓</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div></div>
-      <div class="cr" data-auto><div class="lab">Negotiate the price<small>offers, counters, a fair middle</small></div><div class="c tz"><span class="y">✓</span><em>offers + AI broker</em></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="m">Haggle, no protection</span></div></div>
-      <div class="cr" data-auto><div class="lab">AI checks every listing<small>no outside payment or contact info</small></div><div class="c tz"><span class="y">✓</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div></div>
-      <div class="cr" data-auto><div class="lab">Private AI broker<small>fair price, limits stay secret</small></div><div class="c tz"><span class="y">✓</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div></div>
-      <div class="cr" data-auto><div class="lab">AI checks the transfer<small>screenshot matched to the order</small></div><div class="c tz"><span class="y">✓</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div></div>
+      <div class="cr" data-auto><div class="lab">Negotiate the price<small>offers, counters, a fair middle</small></div><div class="c tz"><span class="y">✓</span><em>offers + counter-offers</em></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="m">Haggle, no protection</span></div></div>
+      <div class="cr" data-auto><div class="lab">AI safety check on every listing<small>no outside payment or contact info</small></div><div class="c tz"><span class="y">✓</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div><div class="c"><span class="x">—</span></div></div>
       <div class="cr" data-auto><div class="lab">Buyer fee<small>on top of the ticket</small></div><div class="c tz"><b class="fee">10%</b></div><div class="c"><span class="fee">Tiered</span></div><div class="c"><span class="fee">Varies</span></div><div class="c"><span class="fee">~10–35%*</span></div><div class="c"><span class="fee">Varies</span></div><div class="c"><span class="fee">~10–15%*</span></div><div class="c"><span class="fee">$0, no protection</span></div></div>
     </div>
     <p class="cmpnote">From each company's public pages and app listings, Nov 2026. Guarantee: refund or replacement after a problem. Escrow: the seller isn't paid until the ticket arrives. *Third-party estimates.</p>
@@ -561,7 +561,7 @@
     <p class="kicker">Competition · SWOT</p>
     <h2>Where Teezy is strong, and what could stop it.</h2>
     <div class="swot">
-      <div class="s" data-auto><h4>Strengths</h4><ul><li>Verified students, Stripe escrow and AI checks in one product</li><li>The only protected student exchange where you can negotiate</li><li>Already working: real checkout, held funds, AI listing check</li></ul></div>
+      <div class="s" data-auto><h4>Strengths</h4><ul><li>Verified students, Stripe escrow and an AI safety check in one product</li><li>The only protected student exchange where you can negotiate</li><li>Already working: real checkout, held funds, AI safety check</li></ul></div>
       <div class="w" data-auto><h4>Weaknesses</h4><ul><li>Thin margin: about $1.43 kept per $50 ticket at a 10% fee</li><li>Depends on USC's transfer rules (current students, 2 weeks before kickoff)</li><li>Needs buyers and sellers on each campus to start</li></ul></div>
       <div class="o" data-auto><h4>Opportunities</h4><ul><li>DPS is warning every student about GroupMe ticket fraud</li><li>0 of 16 students knew a safe student option</li><li>Every Power 4 campus has the same group-chat market</li></ul></div>
       <div class="t" data-auto><h4>Threats</h4><ul><li>SeatGeek is USC's official resale partner</li><li>Student Seats is expanding to more campuses</li><li>USC could restrict student ticket resale</li></ul></div>
@@ -592,7 +592,7 @@
         <tr><td>Stripe card fee (2.9% + 30¢ on $55)</td><td class="neg">($1.90)</td></tr>
         <tr><td>Payout to seller (0.25% + 25¢)</td><td class="neg">($0.38)</td></tr>
         <tr><td>Seller's Stripe account ($2 a month, 2 sales)</td><td class="neg">($1.00)</td></tr>
-        <tr><td>AI checks, listing and transfer (estimate)</td><td class="neg">($0.05)</td></tr>
+        <tr><td>AI safety check on the listing (estimate)</td><td class="neg">($0.05)</td></tr>
         <tr><td>Dispute reserve (0.5% of ticket)</td><td class="neg">($0.25)</td></tr>
         <tr class="tot"><td>Contribution (29% of fee)</td><td>$1.43</td></tr>
       </table>
@@ -681,14 +681,14 @@
   </section>
 
   <!-- appendix: two builds -->
-  <section class="slide" data-in="iris" data-hook="live" data-notes="Two builds, both live right now. On the left, the working version: real backend, the AI scam check and broker, and Stripe escrow. On the right, the vision: every planned feature with sample data, like offers and counteroffers, a watchlist, and planning with friends. [tap into either phone to demo; click outside a phone to get the arrow keys back]">
+  <section class="slide" data-in="iris" data-hook="live" data-notes="Two builds, both live right now. On the left, the working version: real accounts, the AI safety check and Stripe escrow. On the right, the vision: offers and counter-offers, a watchlist and planning with friends, with sample data. [tap into either phone to demo; click outside a phone to get the arrow keys back]">
     <div class="duo">
       <div class="copy">
         <p class="kicker" style="margin:0">Appendix · Try it live</p>
         <h2 style="font-size:40px">Two builds. Both running now.</h2>
         <div class="vlist">
-          <div data-auto><b>Working build:</b> real accounts and listings, the AI listing check and broker, Stripe escrow, AI transfer check.</div>
-          <div data-auto><b>Vision build:</b> where Teezy goes next, with sample data. The same AI broker and listing check, plus offers and counteroffers, a watchlist, plans with friends, event albums.</div>
+          <div data-auto><b>Working build:</b> real accounts and listings, the AI safety check, Stripe escrow.</div>
+          <div data-auto><b>Vision build:</b> where Teezy goes next, with sample data. Offers and counter-offers, a watchlist, plans with friends and event albums, plus the AI safety check.</div>
         </div>
         <p class="modeline" style="margin:0">Tap inside a phone to use it. Click outside it to get the arrow keys back.</p>
       </div>
@@ -941,7 +941,7 @@
       // the AI rows light up on the click: they are what only Teezy does
       step: function(s, n, animate){
         s.classList.toggle('lit', n >= 1);
-        if (n >= 1 && animate && !calm) [].slice.call(s.querySelectorAll('.cr')).slice(4, 8).forEach(function(r, i){
+        if (n >= 1 && animate && !calm) [].slice.call(s.querySelectorAll('.cr')).slice(4, 6).forEach(function(r, i){
           r.querySelector('.c.tz').animate([{ transform:'scale(1)' }, { transform:'scale(1.25)', offset:.4 }, { transform:'scale(1)' }], { duration:BEAT * 5, delay:i * BEAT * 1.5, easing:OUT });
         });
       },

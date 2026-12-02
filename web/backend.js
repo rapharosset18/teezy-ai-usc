@@ -86,7 +86,7 @@ window.installTeezyBackend = function (ui, opts) {
       '<div class="tz-samples">' + SAMPLES.map(function (s, i) { return '<button type="button" class="chip" data-act="brokersample" data-i="' + i + '">' + esc(s[0]) + '</button>'; }).join('') + '</div>' +
       '<p id="backend-error" class="sub" role="alert"></p>' + submit('Fill it in with AI') + '</form>' +
       note('AI proposes, code decides: the AI reads your words; prices, matches and payouts are set by fixed rules.');
-    return panel('Teezy broker', body);
+    return panel('Post a ticket', body);
   };
   // The broker sheet grows out of the Teezy logo and shrinks back into it when closed.
   function logoMorph(sheetEl, logo) {
