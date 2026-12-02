@@ -301,6 +301,21 @@
   .src{ font-size:15px; line-height:1.55; color:var(--soft); columns:2; column-gap:40px; margin-top:24px; }
   .src p{ margin:0 0 8px; break-inside:avoid; }
 
+  /* strategy canvas (ERRC) */
+  .cv-wrap{ margin-top:14px; }
+  .canvas{ width:100%; height:auto; display:block; overflow:visible; }
+  .cv-sec{ font-size:21px; font-weight:900; text-anchor:middle; fill:var(--ink); }
+  .cv-div{ stroke:var(--line); stroke-width:1.5; stroke-dasharray:3 4; }
+  .cv-axis{ stroke:var(--line); stroke-width:2; }
+  .cv-yl{ font-size:14px; font-weight:700; text-anchor:end; fill:var(--faint); }
+  .cv-fx{ font-size:13.5px; font-weight:600; text-anchor:middle; fill:var(--soft); }
+  .cv-line{ fill:none; stroke-width:2.5; stroke-linejoin:round; stroke-linecap:round; opacity:.85; }
+  .cv-dot{ transform-box:fill-box; transform-origin:center; }
+  .cv-line.us{ stroke-width:6; opacity:1; }
+  .cv-legend{ display:flex; gap:28px; justify-content:center; margin-top:6px; font-size:15px; font-weight:700; color:var(--soft); }
+  .cv-legend span{ display:flex; align-items:center; gap:8px; }
+  .cv-legend i{ display:inline-block; width:30px; }
+
   /* ---------- opening: the 3D Teezy badge ---------- */
   .intro{ position:absolute; inset:0; z-index:40; background:radial-gradient(120% 90% at 50% 42%, #FFFFFF 0%, #FFFFFF 38%, #F2EEE7 100%); display:grid; place-items:center; cursor:pointer; overflow:hidden; }
   .intro.gone{ display:none; }
@@ -443,6 +458,14 @@
       <div class="pillar" data-auto><div class="ic" style="background:var(--green-wash);color:var(--green-text)">✓</div><h3>Escrow on Stripe</h3><p>Your money is held until the ticket is in your account. AI checks the transfer screenshot first.</p></div>
     </div>
     <div class="uvp" data-build="1"><b>For USC students who buy and sell tickets with each other,</b> Teezy is a verified student ticket exchange that holds the money until the ticket arrives and uses AI to check every listing and transfer. <b>Unlike group chats and resale sites,</b> nobody can talk you into paying outside it, and you can negotiate a fair price.</div>
+  </section>
+
+  <!-- 4b strategy canvas -->
+  <section class="slide" data-in="scan" data-hook="canvas" data-notes="This is our strategy canvas. We eliminate unprotected peer-to-peer payments and take-it-or-leave-it pricing. We reduce total fees and the hunting across group chats. We raise escrow protection and student ID verification above everyone else. And we create what nobody offers: in-app offers and counter-offers, reputation scores, and payouts released only after the transfer is verified.">
+    <p class="kicker">Value proposition · Strategy canvas</p>
+    <h2>Eliminate, reduce, raise, create.</h2>
+    <div class="cv-wrap" data-auto><svg class="canvas" viewBox="0 0 1136 380" role="img" aria-label="Strategy canvas: Teezy versus GroupMe and Venmo, StubHub and SeatGeek, and Student Seats across nine factors"><text x="186" y="20" class="cv-sec">Eliminate</text><text x="419" y="20" class="cv-sec">Reduce</text><line x1="302" y1="32" x2="302" y2="310" class="cv-div"/><text x="651" y="20" class="cv-sec">Raise</text><line x1="535" y1="32" x2="535" y2="310" class="cv-div"/><text x="942" y="20" class="cv-sec">Create</text><line x1="767" y1="32" x2="767" y2="310" class="cv-div"/><line x1="70" y1="310" x2="1116" y2="310" class="cv-axis"/><line x1="70" y1="32" x2="70" y2="310" class="cv-axis"/><text x="58" y="45" class="cv-yl">High</text><text x="58" y="315" class="cv-yl">Low</text><text x="128" y="334" class="cv-fx"><tspan x="128" dy="0">Unprotected</tspan><tspan x="128" dy="17">P2P payments</tspan></text><text x="244" y="334" class="cv-fx"><tspan x="244" dy="0">Take-it-or-leave-it</tspan><tspan x="244" dy="17">pricing</tspan></text><text x="361" y="334" class="cv-fx"><tspan x="361" dy="0">Total fees</tspan></text><text x="477" y="334" class="cv-fx"><tspan x="477" dy="0">Hunting across</tspan><tspan x="477" dy="17">group chats</tspan></text><text x="593" y="334" class="cv-fx"><tspan x="593" dy="0">Escrow</tspan><tspan x="593" dy="17">protection</tspan></text><text x="709" y="334" class="cv-fx"><tspan x="709" dy="0">Student ID</tspan><tspan x="709" dy="17">verification</tspan></text><text x="825" y="334" class="cv-fx"><tspan x="825" dy="0">In-app offer /</tspan><tspan x="825" dy="17">counter-offer</tspan></text><text x="942" y="334" class="cv-fx"><tspan x="942" dy="0">Reputation</tspan><tspan x="942" dy="17">scores</tspan></text><text x="1058" y="334" class="cv-fx"><tspan x="1058" dy="0">Receipt-verified</tspan><tspan x="1058" dy="17">payout</tspan></text><path d="M128.1,67.0 L244.3,148.0 L360.6,296.5 L476.8,67.0 L593.0,296.5 L709.2,256.0 L825.4,202.0 L941.7,283.0 L1057.9,296.5" class="cv-line" stroke="#D27A3C" stroke-dasharray="10 7" data-cv/><path d="M244.3,67.0 L360.6,67.0 L476.8,256.0 L593.0,94.0 L709.2,283.0 L825.4,296.5 L941.7,256.0 L1057.9,256.0" class="cv-line" stroke="#5B7BD5" stroke-dasharray="2 6" data-cv/><path d="M128.1,283.0 L244.3,67.0 L360.6,161.5 L476.8,229.0 L593.0,94.0 L709.2,121.0 L825.4,296.5 L941.7,256.0 L1057.9,256.0" class="cv-line" stroke="#3BA88A" stroke-dasharray="12 6 2 6" data-cv/><path d="M128.1,283.0 L244.3,283.0 L360.6,215.5 L476.8,229.0 L593.0,67.0 L709.2,67.0 L825.4,67.0 L941.7,94.0 L1057.9,53.5" class="cv-line us" stroke="#990000" data-cv/><circle cx="128.1" cy="283.0" r="7" fill="#990000" class="cv-dot"/><circle cx="244.3" cy="283.0" r="7" fill="#990000" class="cv-dot"/><circle cx="360.6" cy="215.5" r="7" fill="#990000" class="cv-dot"/><circle cx="476.8" cy="229.0" r="7" fill="#990000" class="cv-dot"/><circle cx="593.0" cy="67.0" r="7" fill="#990000" class="cv-dot"/><circle cx="709.2" cy="67.0" r="7" fill="#990000" class="cv-dot"/><circle cx="825.4" cy="67.0" r="7" fill="#990000" class="cv-dot"/><circle cx="941.7" cy="94.0" r="7" fill="#990000" class="cv-dot"/><circle cx="1057.9" cy="53.5" r="7" fill="#990000" class="cv-dot"/></svg></div>
+    <div class="cv-legend"><span><i style="border-top:3px dashed #D27A3C"></i>GroupMe / Venmo / Zelle</span><span><i style="border-top:3px dotted #5B7BD5"></i>StubHub / SeatGeek</span><span><i style="border-top:3px dashed #3BA88A"></i>Student Seats / Aries</span><span><i style="border-top:5px solid #990000"></i>Teezy</span></div>
   </section>
 
   <!-- 5 -->
@@ -926,6 +949,20 @@
       landed: function(s){
         if (calm) return;
         s.querySelector('.tzglow').animate([{ transform:'scaleY(.2)', opacity:0 }, { transform:'scaleY(1.03)', opacity:1, offset:.7 }, { transform:'scaleY(1)', opacity:1 }], { duration:BEAT * 6, easing:OUT });
+      }
+    },
+    canvas: {
+      // the competitors' curves draw in first, then Teezy's line and its points land on the beat
+      landed: function(s){
+        if (calm) return;
+        [].slice.call(s.querySelectorAll('[data-cv]')).forEach(function(p, i){
+          var len = p.getTotalLength(), us = p.classList.contains('us');
+          if (!us) return p.animate([{ opacity:0 }, { opacity:.85 }], { duration:BEAT * 5, delay:i * BEAT * 2, easing:OUT, fill:'backwards' });
+          p.animate([{ strokeDasharray:len + ' ' + len, strokeDashoffset:len }, { strokeDasharray:len + ' ' + len, strokeDashoffset:0 }], { duration:BEAT * 14, delay:BEAT * 6, easing:EASE, fill:'backwards' });
+        });
+        [].slice.call(s.querySelectorAll('.cv-dot')).forEach(function(c, i){
+          c.animate([{ opacity:0, transform:'scale(0)' }, { opacity:1, transform:'scale(1.4)', offset:.6 }, { opacity:1, transform:'scale(1)' }], { duration:BEAT * 4, delay:BEAT * 6 + i * BEAT * 1.55, easing:OUT, fill:'backwards' });
+        });
       }
     },
     live: {
