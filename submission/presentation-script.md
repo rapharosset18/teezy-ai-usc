@@ -138,17 +138,17 @@ Slides 18 (Sources) and 19 (Appendix: try it live) are for questions.
 ### Slide 15 · Pro forma (9:35–10:15)
 **[click]** to the slide.
 
-"Over four years, one campus becomes ten. Trades grow from about seven thousand to ninety-six thousand a year, and revenue from thirty-five thousand to 482 thousand dollars. Contribution stays at twenty-nine percent, so fixed costs keep us below breakeven through 2030. The cumulative cash need is about one million dollars by the end of 2030."
+"Over four years, one campus becomes ten. Trades grow from about seven thousand to ninety-six thousand a year, and revenue from thirty-five thousand to 482 thousand dollars. In 2027 the team works unpaid, so the first year costs only about twenty-five thousand dollars. Contribution stays at twenty-nine percent, so fixed costs keep us below breakeven through 2030, with a cumulative cash need just under one million dollars."
 
 ### Slide 16 · Funding (10:15–10:50)
 **[click]** to the slide.
 
-"So we'd raise a 750 thousand dollar pre-seed. Together with about 118 thousand from trades, it funds the plan through December 2029 with a 138 thousand dollar reserve. Most of it goes to people: the founders, one engineer and campus operations. The milestones: a USC pilot in May 2027, seven thousand trades by December, three campuses in 2028 and six in 2029. We'd need a seed round in 2030."
+"To launch, we're raising fifteen thousand dollars. With about ten thousand from the pilot's own trades, that covers 2027: launch marketing, legal and insurance, and hosting and AI, while the team works unpaid. The milestones: live Stripe payments in January, the USC pilot for spring sports in May, the full football season in September, and about seven thousand trades by December. If we hit those, we raise a seed round of about 550 thousand dollars to scale to more campuses in 2028."
 
 ### Slide 17 · Summary (10:50–11:15)
 **[click]** to the slide.
 
-"To sum up: we prove Teezy at USC in 2027, raise a 750 thousand dollar pre-seed, and reach ten campuses by 2030. Let's make the next DPS ticket email unnecessary. Thank you. We're happy to take questions."
+"To sum up: we prove Teezy at USC in 2027 with fifteen thousand dollars, then raise a seed round to reach ten campuses by 2030. Let's make the next DPS ticket email unnecessary. Thank you. We're happy to take questions."
 
 ---
 
@@ -163,3 +163,4 @@ Slides 18 (Sources) and 19 (Appendix: try it live) are for questions.
 - *Isn't the margin too thin?* "At a ten percent fee, yes, it's thin. That's why price is the first thing that must be true: at twelve percent, breakeven drops from about 29 campuses to 17."
 - *What does the AI actually do?* "It reads what students type, flags outside payment and contact details, finds the fair price between two private limits, and checks the transfer screenshot. Code makes every decision about money."
 - *Are the numbers real?* "Enrollment, Stripe fees, the DPS email and our survey are real. Ticket price, trading share, adoption and costs are our estimates, and each slide says so."
+- *Can you really launch on $15K?* "For one campus, yes, because the team works unpaid in year one and the product is already built. The money covers launch marketing, legal and insurance, and hosting. Scaling to more campuses needs the seed round."
